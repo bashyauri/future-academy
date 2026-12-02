@@ -29,7 +29,7 @@
 
                         @if (session('status') === 'verification-link-sent')
                             <flux:text class="mt-2 font-medium !dark:text-green-400 !text-green-600">
-                                {{ __('A new verification link has been sent to your email address.') }}
+                                {{ __('A new verification link has been sent to your email address. Please check your inbox and spam/junk folder.') }}
                             </flux:text>
                         @endif
                     </div>
